@@ -11,10 +11,10 @@ export default function MandaListaLayout({ children }: { children: React.ReactNo
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="border-b border-border">
+      <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <nav
           aria-label="Navegação do MandaLista"
-          className="container flex h-16 max-w-4xl items-center justify-between"
+          className="container flex h-16 max-w-6xl items-center justify-between"
         >
           <Link
             href={mandalista.path}
@@ -44,7 +44,7 @@ export default function MandaListaLayout({ children }: { children: React.ReactNo
       </main>
 
       <footer className="border-t border-border bg-muted py-8">
-        <div className="container flex max-w-4xl flex-col items-center justify-between gap-3 text-sm text-muted-foreground md:flex-row">
+        <div className="container flex max-w-6xl flex-col items-center justify-between gap-3 text-sm text-muted-foreground md:flex-row">
           <p>
             © {year} {mandalista.name} · por{' '}
             <Link href="/" className="underline-offset-4 hover:text-foreground hover:underline">
