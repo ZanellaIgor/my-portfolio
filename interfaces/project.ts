@@ -15,7 +15,7 @@ export interface Project {
   repoUrl?: string;
   /** Repositórios separados de front-end e back-end */
   repos?: ProjectRepositories;
-  category: 'fullstack' | 'frontend';
+  category: 'fullstack' | 'frontend' | 'mobile';
   details: {
     challenge: string;
     solution: string;

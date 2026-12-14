@@ -388,6 +388,7 @@ const FILTERS = [
   { value: 'all', label: 'Todos' },
   { value: 'fullstack', label: 'Full Stack' },
   { value: 'frontend', label: 'Frontend' },
+  { value: 'mobile', label: 'Mobile' },
 ] as const;
 
 export function Projects() {

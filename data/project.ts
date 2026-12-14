@@ -47,6 +47,41 @@ export const projects: Project[] = [
     },
   },
   {
+    id: 6,
+    title: 'MandaLista — Lista de Compras',
+    description:
+      'App Android de lista de compras: monte a lista, mande pelo WhatsApp ou qualquer app e receba a lista pronta pelo menu Compartilhar. Tudo no aparelho, sem cadastro nem nuvem.',
+    image: '/mandalista.png',
+    tags: [
+      'React Native',
+      'Expo',
+      'Expo Router',
+      'TypeScript',
+      'EAS Build',
+      'AsyncStorage',
+      'Jest',
+      'Android',
+    ],
+    demoUrl: '/mandalista',
+    category: 'mobile',
+    details: {
+      challenge:
+        'Compartilhar a lista do mercado com a família sem exigir cadastro, servidor ou que todos tenham o app, e mesmo assim permitir abrir e atualizar a lista recebida com um toque.',
+      solution:
+        'App Expo (React Native) com Expo Router e arquitetura orientada a operações puras e idempotentes, pronta para sincronizar com um banco no futuro. A lista viaja como texto legível pelo menu Compartilhar do Android e é reconstruída no aparelho de quem recebe. Versão de produção sem permissão de internet, build e publicação com EAS.',
+      features: [
+        'Enviar a lista por qualquer app (WhatsApp, Telegram, SMS) como texto legível',
+        'Receber pelo menu Compartilhar do Android: a lista abre pronta',
+        'Receber de volta atualiza a lista existente, sem duplicar',
+        'Desfazer ao remover itens ou apagar listas',
+        'Vários itens de uma vez, sugestões e progresso de compra',
+        'Acessibilidade: leitor de tela, alvos de 48 dp e contraste WCAG AA',
+        'Privacidade por construção: dados só no aparelho, sem internet',
+        'Regras de negócio puras cobertas por testes com Jest',
+      ],
+    },
+  },
+  {
     id: 2,
     title: 'Quick Chat',
     description:
