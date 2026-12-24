@@ -54,7 +54,7 @@ const features = [
   {
     icon: Inbox,
     title: 'Receba pronta',
-    text: 'Segure a mensagem, toque em Compartilhar e escolha MandaLista: a lista abre pronta para riscar. Mandaram de volta? A sua é atualizada, sem duplicar.',
+    text: 'Toque no link da mensagem e a lista abre no MandaLista, pronta para riscar. Mandaram de volta? A sua é atualizada, sem duplicar.',
   },
   {
     icon: ListChecks,
@@ -78,7 +78,7 @@ const privacy = [
 const steps = [
   { title: 'Monte', text: 'Digite os itens ou toque nas sugestões.' },
   { title: 'Mande', text: 'Toque em Mandar e escolha o WhatsApp de quem vai ao mercado.' },
-  { title: 'Risque', text: 'Quem recebe abre no MandaLista e vai riscando. Para mostrar o que já comprou, é só mandar de volta.' },
+  { title: 'Risque', text: 'Quem recebe toca no link, a lista abre no MandaLista e é só ir riscando. Para mostrar o que já comprou, é só mandar de volta.' },
 ];
 
 /** Moldura de celular para as capturas de tela. */
@@ -124,7 +124,10 @@ function ChatBubble({ className = '' }: { className?: string }) {
         ))}
       </ul>
       <p className="mt-2 text-[11px] opacity-70">
-        Para abrir no app MandaLista: segure esta mensagem, toque em Compartilhar e escolha MandaLista.
+        Abrir no MandaLista:{' '}
+        <span className="break-all text-sky-700 underline dark:text-sky-300">
+          https://igorzanelladev.com.br/mandalista/abrir#1TWVy…
+        </span>
       </p>
       <p className="mt-1 flex items-center justify-end gap-1 text-[10px] opacity-60">
         18:42 <CheckCheck className="h-3.5 w-3.5 text-sky-500" aria-hidden />

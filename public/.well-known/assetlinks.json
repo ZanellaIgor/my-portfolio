@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zanellaigor.mandalista",
+      "sha256_cert_fingerprints": [
+        "14:59:B0:2E:63:67:37:B3:C4:7C:FC:4C:78:6F:8A:7E:FA:9D:91:96:A4:1D:5A:F5:9F:24:15:30:74:ED:B9:BC"
+      ]
+    }
+  }
+]
