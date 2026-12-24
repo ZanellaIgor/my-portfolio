@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.zanellaigor.mandalista",
       "sha256_cert_fingerprints": [
+        "CC:7A:1E:AB:5E:E7:76:FB:F1:17:A6:7C:9A:5E:0C:55:7C:AE:CD:7D:19:7D:40:59:AE:95:98:DA:F5:2D:D9:2B",
         "14:59:B0:2E:63:67:37:B3:C4:7C:FC:4C:78:6F:8A:7E:FA:9D:91:96:A4:1D:5A:F5:9F:24:15:30:74:ED:B9:BC"
       ]
     }
